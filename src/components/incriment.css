@@ -1,0 +1,16 @@
+
+.incriment_container{
+    background-color:var(--primary-color);
+    height: 200px;   
+}
+.score-button{
+    padding: 10px 30px;
+    background-color:var(--secondary-color);
+    margin: 10px;
+    font-size: 30px;
+    color: white;
+}
+.score-button:hover{
+    cursor: pointer;
+    background-color: beige;
+}
